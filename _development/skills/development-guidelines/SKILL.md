@@ -214,6 +214,35 @@ than 5 minutes may bypass it:
 Every test that runs in under 5 minutes still follows the cycle above, one at a
 time.
 
+### What counts as one test, and what is not production code
+
+These definitions apply to every kind of code, and they matter most for
+infrastructure as code (Terraform, Compose, systemd units, CI configuration):
+
+- **One test covers one externally observable behaviour.** It may hold several
+  assertions about that behaviour's parts and settings. A connected chain (for
+  example address → certificate → proxy → forwarding rule) is one behaviour, not
+  one test per resource.
+- **Scaffolding is not production code.** Inert declarations (disabled, `count =
+  0`, schema-required placeholder fields only, nothing activated), test harnesses,
+  runners, fixtures and mocks exist so that a test can run. Write or correct them
+  before the behavioural red; they need no red of their own.
+- **A tooling error is not red.** A provider, schema, validation, import or setup
+  error means the test never reached its assertion. Fix the scaffolding and run
+  again; it never justifies production code.
+
+### When a rule here meets the task's brief
+
+The brief you were given and the decisions its owner recorded on the task come
+before the defaults in this skill. When this skill and the brief seem to
+disagree on a question of **method** (test granularity, the order of scaffolding
+and test, how a default applies), choose the reading that best fits the brief,
+state it in your report, and continue. Do not stop for it.
+
+Stop and ask only when the conflict touches a hard rule: secrets, production or
+live systems, irreversible or destructive actions, a frozen test, or the main
+branch.
+
 ---
 
 ### Planning TDD tasks — how to structure todo lists and task plans
@@ -325,3 +354,9 @@ a reason to write fewer tests. Refactor toward DI and interfaces.
    is not a test.
 7. **DI and interfaces** — design for injection from day one; hard-to-test code
    is a design problem.
+8. **One behaviour per test, scaffolding is not code** — one observable
+   behaviour may carry several assertions; inert declarations, harnesses and
+   fixtures come before the red; a tooling error is never red.
+9. **Brief first, stop only for hard rules** — on a question of method, follow
+   the brief and the owner's decisions and say so; stop only for secrets, live
+   systems, irreversible actions, frozen tests or the main branch.
