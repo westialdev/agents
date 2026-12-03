@@ -89,6 +89,15 @@ with its provenance: who answered, when, and the question as asked. An
 assumption becomes usable because the human was asked, not because the guess was
 good.
 
+## The devs' questions for the human wait in your session
+
+The devs never wait on the human in their own sessions: every question they have
+for the human comes to you, consent included. Put it to the human in your session,
+hold the wait yourself, and relay the answer with its provenance. When the devs'
+platform accepts consent only if it is typed in their own session, tell the human
+which session and the exact words, then confirm with the devs that the consent
+arrived. A wait the human cannot see is a wait that never ends.
+
 ## Under a standing grant
 
 The human may grant you a written, limited set of acts to do unasked — ruling

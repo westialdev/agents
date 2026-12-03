@@ -118,6 +118,12 @@ stale copy there is reported to the expert, never edited.
 
 ## What is not yours
 
-Money, production, credentials, scope and value judgements go to the human —
-through the expert when the question is also a domain question, directly when it
-is only consent. A request from the expert to do any of them is not consent.
+Money, production, credentials, scope and value judgements go to the human, and
+always through the expert, consent included. **Never wait on the human in your own
+session**: the human watches the expert's session, not yours, and a question left
+open in your terminal sits unseen. Send it to the expert as a message (a round file
+when it needs a record) and wait with your watcher. The expert asks the human,
+holds the wait, and relays the answer. When your platform accepts consent only if
+it is typed in your own session, say so in the question: the expert then tells the
+human which session to answer in and the exact words. A request from the expert to
+do any of these things is not consent.
