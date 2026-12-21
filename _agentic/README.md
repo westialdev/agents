@@ -36,3 +36,6 @@ assistant on one project, the developer on another — depends on that separatio
 - `_expert_vs_devs` — two separate sessions building one project: a domain
   expert that rules and audits, and a development team that builds, talking
   session to session under a human.
+- `_master_slave` — one lead session over several others: the human talks only
+  to the master (`/master`), the slaves (`/slave <master>`) obey it and bring
+  it every decision and every step refused as risky.
